@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="../Tooded_EFCore.Tests/Tooded_EFCore.Tests.csproj" Id="f0877c12-1d5a-459d-abfa-481ae55dcf4f" />
   <Project Path="../TootedSetup/TootedSetup.vdproj" Type="Installer" />
   <Project Path="Tooted.csproj" />
 </Solution>
